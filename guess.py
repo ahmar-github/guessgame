@@ -1,6 +1,5 @@
 import random
-
-# Generate a random number between 1 and 100
+# random number guess
 secret_number = random.randint(1, 100)
 
 print("🎯 Welcome to the Number Guessing Game!")
